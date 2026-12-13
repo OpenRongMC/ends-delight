@@ -1,0 +1,1097 @@
+blocks:
+  ends_delight:chorus_fruit_pie:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: ends_delight:chorus_fruit_pie
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        bites:
+          type: int
+          default: 0
+          min: 0
+          max: 3
+        facing:
+          type: 4-direction
+          default: north
+      appearances:
+        "bites=0,facing=north":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+        "bites=1,facing=north":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+        "bites=2,facing=north":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+        "bites=3,facing=north":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+        "bites=0,facing=south":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: 180
+        "bites=1,facing=south":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: 180
+        "bites=2,facing=south":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: 180
+        "bites=3,facing=south":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: 180
+        "bites=0,facing=west":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: 90
+        "bites=1,facing=west":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: 90
+        "bites=2,facing=west":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: 90
+        "bites=3,facing=west":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: 90
+        "bites=0,facing=east":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: -90
+        "bites=1,facing=east":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: -90
+        "bites=2,facing=east":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: -90
+        "bites=3,facing=east":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_fruit_pie
+            yaw: -90
+      variants:
+        "bites=0,facing=north":
+          appearance: "bites=0,facing=north"
+        "bites=1,facing=north":
+          appearance: "bites=1,facing=north"
+        "bites=2,facing=north":
+          appearance: "bites=2,facing=north"
+        "bites=3,facing=north":
+          appearance: "bites=3,facing=north"
+        "bites=0,facing=south":
+          appearance: "bites=0,facing=south"
+        "bites=1,facing=south":
+          appearance: "bites=1,facing=south"
+        "bites=2,facing=south":
+          appearance: "bites=2,facing=south"
+        "bites=3,facing=south":
+          appearance: "bites=3,facing=south"
+        "bites=0,facing=west":
+          appearance: "bites=0,facing=west"
+        "bites=1,facing=west":
+          appearance: "bites=1,facing=west"
+        "bites=2,facing=west":
+          appearance: "bites=2,facing=west"
+        "bites=3,facing=west":
+          appearance: "bites=3,facing=west"
+        "bites=0,facing=east":
+          appearance: "bites=0,facing=east"
+        "bites=1,facing=east":
+          appearance: "bites=1,facing=east"
+        "bites=2,facing=east":
+          appearance: "bites=2,facing=east"
+        "bites=3,facing=east":
+          appearance: "bites=3,facing=east"
+  ends_delight:chorus_succulent:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: ends_delight:chorus_succulent
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        succulent:
+          type: int
+          default: 1
+          min: 1
+          max: 3
+      appearances:
+        "succulent=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_succulent
+        "succulent=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_succulent
+        "succulent=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:chorus_succulent
+      variants:
+        "succulent=1":
+          appearance: "succulent=1"
+        "succulent=2":
+          appearance: "succulent=2"
+        "succulent=3":
+          appearance: "succulent=3"
+  ends_delight:dragon_leg_with_sauce_block:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: ends_delight:dragon_leg_with_sauce_block
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      auto_state:
+        type: solid
+        id: ends_delight_carrier_solid
+      transparent: true
+      entity_renderer:
+        item: ends_delight:dragon_leg_with_sauce_block
+        yaw: 90
+  ends_delight:dragon_meat_stew_block:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: ends_delight:dragon_meat_stew_block
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        servings:
+          type: int
+          default: 4
+          min: 0
+          max: 4
+      appearances:
+        "facing=north,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+        "facing=south,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: 180
+        "facing=west,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: 90
+        "facing=east,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: -90
+        "facing=north,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+        "facing=south,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: 180
+        "facing=west,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: 90
+        "facing=east,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: -90
+        "facing=north,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+        "facing=south,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: 180
+        "facing=west,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: 90
+        "facing=east,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: -90
+        "facing=north,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+        "facing=south,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: 180
+        "facing=west,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: 90
+        "facing=east,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: -90
+        "facing=north,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+        "facing=south,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: 180
+        "facing=west,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: 90
+        "facing=east,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:dragon_meat_stew_block
+            yaw: -90
+      variants:
+        "facing=north,servings=0":
+          appearance: "facing=north,servings=0"
+        "facing=south,servings=0":
+          appearance: "facing=south,servings=0"
+        "facing=west,servings=0":
+          appearance: "facing=west,servings=0"
+        "facing=east,servings=0":
+          appearance: "facing=east,servings=0"
+        "facing=north,servings=1":
+          appearance: "facing=north,servings=1"
+        "facing=south,servings=1":
+          appearance: "facing=south,servings=1"
+        "facing=west,servings=1":
+          appearance: "facing=west,servings=1"
+        "facing=east,servings=1":
+          appearance: "facing=east,servings=1"
+        "facing=north,servings=2":
+          appearance: "facing=north,servings=2"
+        "facing=south,servings=2":
+          appearance: "facing=south,servings=2"
+        "facing=west,servings=2":
+          appearance: "facing=west,servings=2"
+        "facing=east,servings=2":
+          appearance: "facing=east,servings=2"
+        "facing=north,servings=3":
+          appearance: "facing=north,servings=3"
+        "facing=south,servings=3":
+          appearance: "facing=south,servings=3"
+        "facing=west,servings=3":
+          appearance: "facing=west,servings=3"
+        "facing=east,servings=3":
+          appearance: "facing=east,servings=3"
+        "facing=north,servings=4":
+          appearance: "facing=north,servings=4"
+        "facing=south,servings=4":
+          appearance: "facing=south,servings=4"
+        "facing=west,servings=4":
+          appearance: "facing=west,servings=4"
+        "facing=east,servings=4":
+          appearance: "facing=east,servings=4"
+  ends_delight:end_stove:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: ends_delight:end_stove
+    settings:
+      hardness: 3.5
+      resistance: 4
+      is_suffocating: true
+      is_redstone_conductor: true
+      sounds:
+        break: minecraft:block.stone.break
+        place: minecraft:block.stone.place
+        hit: minecraft:block.stone.hit
+        step: minecraft:block.stone.step
+        fall: minecraft:block.stone.fall
+      tags:
+        - minecraft:mineable/pickaxe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        lit:
+          type: boolean
+          default: false
+      appearances:
+        "facing=north,lit=false":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:end_stove
+        "facing=south,lit=false":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:end_stove
+            yaw: 180
+        "facing=west,lit=false":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:end_stove
+            yaw: 90
+        "facing=east,lit=false":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:end_stove
+            yaw: -90
+        "facing=north,lit=true":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:end_stove
+        "facing=south,lit=true":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:end_stove
+            yaw: 180
+        "facing=west,lit=true":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:end_stove
+            yaw: 90
+        "facing=east,lit=true":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:end_stove
+            yaw: -90
+      variants:
+        "facing=north,lit=false":
+          appearance: "facing=north,lit=false"
+        "facing=south,lit=false":
+          appearance: "facing=south,lit=false"
+        "facing=west,lit=false":
+          appearance: "facing=west,lit=false"
+        "facing=east,lit=false":
+          appearance: "facing=east,lit=false"
+        "facing=north,lit=true":
+          appearance: "facing=north,lit=true"
+          settings:
+            luminance: 13
+        "facing=south,lit=true":
+          appearance: "facing=south,lit=true"
+          settings:
+            luminance: 13
+        "facing=west,lit=true":
+          appearance: "facing=west,lit=true"
+          settings:
+            luminance: 13
+        "facing=east,lit=true":
+          appearance: "facing=east,lit=true"
+          settings:
+            luminance: 13
+  ends_delight:grilled_shulker_block:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: ends_delight:grilled_shulker_block
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        servings:
+          type: int
+          default: 4
+          min: 0
+          max: 4
+      appearances:
+        "facing=north,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+        "facing=south,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: 180
+        "facing=west,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: 90
+        "facing=east,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: -90
+        "facing=north,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+        "facing=south,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: 180
+        "facing=west,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: 90
+        "facing=east,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: -90
+        "facing=north,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+        "facing=south,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: 180
+        "facing=west,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: 90
+        "facing=east,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: -90
+        "facing=north,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+        "facing=south,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: 180
+        "facing=west,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: 90
+        "facing=east,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: -90
+        "facing=north,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+        "facing=south,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: 180
+        "facing=west,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: 90
+        "facing=east,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:grilled_shulker_block
+            yaw: -90
+      variants:
+        "facing=north,servings=0":
+          appearance: "facing=north,servings=0"
+        "facing=south,servings=0":
+          appearance: "facing=south,servings=0"
+        "facing=west,servings=0":
+          appearance: "facing=west,servings=0"
+        "facing=east,servings=0":
+          appearance: "facing=east,servings=0"
+        "facing=north,servings=1":
+          appearance: "facing=north,servings=1"
+        "facing=south,servings=1":
+          appearance: "facing=south,servings=1"
+        "facing=west,servings=1":
+          appearance: "facing=west,servings=1"
+        "facing=east,servings=1":
+          appearance: "facing=east,servings=1"
+        "facing=north,servings=2":
+          appearance: "facing=north,servings=2"
+        "facing=south,servings=2":
+          appearance: "facing=south,servings=2"
+        "facing=west,servings=2":
+          appearance: "facing=west,servings=2"
+        "facing=east,servings=2":
+          appearance: "facing=east,servings=2"
+        "facing=north,servings=3":
+          appearance: "facing=north,servings=3"
+        "facing=south,servings=3":
+          appearance: "facing=south,servings=3"
+        "facing=west,servings=3":
+          appearance: "facing=west,servings=3"
+        "facing=east,servings=3":
+          appearance: "facing=east,servings=3"
+        "facing=north,servings=4":
+          appearance: "facing=north,servings=4"
+        "facing=south,servings=4":
+          appearance: "facing=south,servings=4"
+        "facing=west,servings=4":
+          appearance: "facing=west,servings=4"
+        "facing=east,servings=4":
+          appearance: "facing=east,servings=4"
+  ends_delight:steamed_dragon_egg_block:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: ends_delight:steamed_dragon_egg_block
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: false
+      is_redstone_conductor: false
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      properties:
+        facing:
+          type: 4-direction
+          default: north
+        servings:
+          type: int
+          default: 4
+          min: 0
+          max: 4
+      appearances:
+        "facing=north,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+        "facing=south,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: 180
+        "facing=west,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: 90
+        "facing=east,servings=0":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: -90
+        "facing=north,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+        "facing=south,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: 180
+        "facing=west,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: 90
+        "facing=east,servings=1":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: -90
+        "facing=north,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+        "facing=south,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: 180
+        "facing=west,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: 90
+        "facing=east,servings=2":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: -90
+        "facing=north,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+        "facing=south,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: 180
+        "facing=west,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: 90
+        "facing=east,servings=3":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: -90
+        "facing=north,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+        "facing=south,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: 180
+        "facing=west,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: 90
+        "facing=east,servings=4":
+          auto_state:
+            type: solid
+            id: ends_delight_carrier_solid
+          transparent: true
+          entity_renderer:
+            item: ends_delight:steamed_dragon_egg_block
+            yaw: -90
+      variants:
+        "facing=north,servings=0":
+          appearance: "facing=north,servings=0"
+        "facing=south,servings=0":
+          appearance: "facing=south,servings=0"
+        "facing=west,servings=0":
+          appearance: "facing=west,servings=0"
+        "facing=east,servings=0":
+          appearance: "facing=east,servings=0"
+        "facing=north,servings=1":
+          appearance: "facing=north,servings=1"
+        "facing=south,servings=1":
+          appearance: "facing=south,servings=1"
+        "facing=west,servings=1":
+          appearance: "facing=west,servings=1"
+        "facing=east,servings=1":
+          appearance: "facing=east,servings=1"
+        "facing=north,servings=2":
+          appearance: "facing=north,servings=2"
+        "facing=south,servings=2":
+          appearance: "facing=south,servings=2"
+        "facing=west,servings=2":
+          appearance: "facing=west,servings=2"
+        "facing=east,servings=2":
+          appearance: "facing=east,servings=2"
+        "facing=north,servings=3":
+          appearance: "facing=north,servings=3"
+        "facing=south,servings=3":
+          appearance: "facing=south,servings=3"
+        "facing=west,servings=3":
+          appearance: "facing=west,servings=3"
+        "facing=east,servings=3":
+          appearance: "facing=east,servings=3"
+        "facing=north,servings=4":
+          appearance: "facing=north,servings=4"
+        "facing=south,servings=4":
+          appearance: "facing=south,servings=4"
+        "facing=west,servings=4":
+          appearance: "facing=west,servings=4"
+        "facing=east,servings=4":
+          appearance: "facing=east,servings=4"
+  ends_delight:chorus_fruit_crate:
+    loot:
+      pools:
+        - rolls: 1
+          entries:
+            - type: item
+              item: ends_delight:chorus_fruit_crate
+    settings:
+      hardness: 2
+      resistance: 2
+      is_suffocating: true
+      is_redstone_conductor: true
+      sounds:
+        break: minecraft:block.wood.break
+        place: minecraft:block.wood.place
+        hit: minecraft:block.wood.hit
+        step: minecraft:block.wood.step
+        fall: minecraft:block.wood.fall
+      tags:
+        - minecraft:mineable/axe
+    states:
+      auto_state:
+        type: solid
+        id: ends_delight_carrier_solid
+      transparent: true
+      entity_renderer:
+        item: ends_delight:chorus_fruit_crate

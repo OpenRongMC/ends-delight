@@ -1,0 +1,29 @@
+blocks:
+  ends_delight:chorus_fruit_pie:
+    property: bites
+    direction: up
+    max: 3
+    leftovers: false
+    needs_bowl: false
+    serving: ends_delight:chorus_fruit_pie_slice
+  ends_delight:dragon_meat_stew_block:
+    property: servings
+    direction: down
+    max: 4
+    leftovers: true
+    needs_bowl: true
+    serving: ends_delight:dragon_meat_stew
+  ends_delight:grilled_shulker_block:
+    property: servings
+    direction: down
+    max: 4
+    leftovers: true
+    needs_bowl: true
+    serving: ends_delight:grilled_shulker
+  ends_delight:steamed_dragon_egg_block:
+    property: servings
+    direction: down
+    max: 4
+    leftovers: true
+    needs_bowl: true
+    serving: ends_delight:steamed_dragon_egg

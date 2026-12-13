@@ -1,0 +1,518 @@
+recipes:
+  ends_delight:food_smoking_roasted_dragon_meat_smoking:
+    type: smoking
+    ingredient:
+      - "ends_delight:raw_dragon_meat"
+    time: 100
+    experience: 0.35
+    result:
+      id: ends_delight:roasted_dragon_meat
+      count: 1
+  ends_delight:dragon_egg_shell_knife:
+    type: shaped
+    pattern:
+      - "0"
+      - "1"
+    ingredients:
+      "1": "minecraft:popped_chorus_fruit"
+      "0": "ends_delight:half_dragon_egg_shell"
+    result:
+      id: ends_delight:dragon_egg_shell_knife
+      count: 1
+  ends_delight:food_dragon_breath_soda:
+    type: shapeless
+    ingredients:
+      - "minecraft:dragon_breath"
+      - "minecraft:sugar"
+    result:
+      id: ends_delight:dragon_breath_soda
+      count: 1
+  ends_delight:food_smoking_shulker_omelette_smoking:
+    type: smoking
+    ingredient:
+      - "ends_delight:shulker_omelette_mixture"
+    time: 100
+    experience: 0.35
+    result:
+      id: ends_delight:shulker_omelette
+      count: 1
+  ends_delight:food_smelting_shulker_omelette:
+    type: smelting
+    ingredient:
+      - "ends_delight:shulker_omelette_mixture"
+    time: 200
+    experience: 0.35
+    result:
+      id: ends_delight:shulker_omelette
+      count: 1
+  ends_delight:food_campfire_cooking_ender_sausage_campfire:
+    type: campfire_cooking
+    ingredient:
+      - "ends_delight:raw_ender_sausage"
+    time: 600
+    result:
+      id: ends_delight:ender_sausage
+      count: 1
+  ends_delight:food_campfire_cooking_roasted_shulker_meat_slice_campfire:
+    type: campfire_cooking
+    ingredient:
+      - "ends_delight:shulker_meat_slice"
+    time: 600
+    result:
+      id: ends_delight:roasted_shulker_meat_slice
+      count: 1
+  ends_delight:food_smelting_ender_sausage:
+    type: smelting
+    ingredient:
+      - "ends_delight:raw_ender_sausage"
+    time: 200
+    experience: 0.35
+    result:
+      id: ends_delight:ender_sausage
+      count: 1
+  ends_delight:food_chorus_fruit_popsicle:
+    type: shaped
+    pattern:
+      - " 00"
+      - "100"
+      - "21 "
+    ingredients:
+      "2": "minecraft:stick"
+      "1": "minecraft:ice"
+      "0": "ends_delight:chorus_fruit_grain"
+    result:
+      id: ends_delight:chorus_fruit_popsicle
+      count: 1
+  ends_delight:food_smoking_fried_dragon_egg_smoking:
+    type: smoking
+    ingredient:
+      - "ends_delight:liquid_dragon_egg"
+    time: 100
+    experience: 0.35
+    result:
+      id: ends_delight:fried_dragon_egg
+      count: 1
+  ends_delight:food_smoking_dried_endermite_meat:
+    type: smoking
+    ingredient:
+      - "ends_delight:raw_ender_mite_meat"
+    time: 100
+    experience: 0.35
+    result:
+      id: ends_delight:dried_endermite_meat
+      count: 1
+  ends_delight:succulent_to_dye:
+    type: shapeless
+    ingredients:
+      - "ends_delight:chorus_succulent"
+    result:
+      id: minecraft:purple_dye
+      count: 1
+  ends_delight:food_smelting_roasted_dragon_meat:
+    type: smelting
+    ingredient:
+      - "ends_delight:raw_dragon_meat"
+    time: 200
+    experience: 0.35
+    result:
+      id: ends_delight:roasted_dragon_meat
+      count: 1
+  ends_delight:dried_chorus_flower:
+    type: smelting
+    ingredient:
+      - "minecraft:chorus_flower"
+    time: 200
+    experience: 0.35
+    result:
+      id: ends_delight:dried_chorus_flower
+      count: 1
+  ends_delight:food_shulker_omelette_mixture:
+    type: shapeless
+    ingredients:
+      - "minecraft:egg"
+      -
+        - "ends_delight:shulker_meat"
+        - "ends_delight:shulker_meat_slice"
+      - "farmersdelight:onion"
+    result:
+      id: ends_delight:shulker_omelette_mixture
+      count: 1
+  ends_delight:food_smoking_ender_sausage_smoking:
+    type: smoking
+    ingredient:
+      - "ends_delight:raw_ender_sausage"
+    time: 100
+    experience: 0.35
+    result:
+      id: ends_delight:ender_sausage
+      count: 1
+  ends_delight:food_stuffed_rice_cake:
+    type: shapeless
+    ingredients:
+      - "farmersdelight:rice"
+      - "minecraft:sugar"
+      -
+        - "minecraft:chorus_fruit"
+        - "ends_delight:chorus_fruit_grain"
+    result:
+      id: ends_delight:stuffed_rice_cake
+      count: 2
+  ends_delight:non_hatchable_dragon_egg:
+    type: shaped
+    pattern:
+      - "010"
+      - "121"
+      - "010"
+    ingredients:
+      "2": "ends_delight:dragon_tooth"
+      "1": "minecraft:end_crystal"
+      "0": "minecraft:obsidian"
+    result:
+      id: ends_delight:non_hatchable_dragon_egg
+      count: 1
+  ends_delight:purpur_knife:
+    type: shaped
+    pattern:
+      - "1"
+      - "0"
+    ingredients:
+      "1":
+      - "minecraft:popped_chorus_fruit"
+      - "minecraft:purpur_block"
+      "0": "minecraft:popped_chorus_fruit"
+    result:
+      id: ends_delight:purpur_knife
+      count: 1
+  ends_delight:food_chorus_flower_pie:
+    type: shapeless
+    ingredients:
+      - "farmersdelight:wheat_dough"
+      - "ends_delight:dried_chorus_flower"
+      - "ends_delight:dried_chorus_flower"
+      - "minecraft:poppy"
+      - "minecraft:sugar"
+    result:
+      id: ends_delight:chorus_flower_pie
+      count: 1
+  ends_delight:food_roasted_dragon_steak:
+    type: shapeless
+    ingredients:
+      - "ends_delight:chorus_sauce"
+      -
+        - "ends_delight:roasted_dragon_meat_cuts"
+        - "ends_delight:roasted_dragon_meat"
+      - "farmersdelight:tomato"
+      - "minecraft:warped_fungus"
+      - "minecraft:crimson_fungus"
+      - "minecraft:chorus_fruit"
+      - "minecraft:bowl"
+    result:
+      id: ends_delight:roasted_dragon_steak
+      count: 1
+  ends_delight:food_campfire_cooking_fried_dragon_egg_campfire:
+    type: campfire_cooking
+    ingredient:
+      - "ends_delight:liquid_dragon_egg"
+    time: 600
+    result:
+      id: ends_delight:fried_dragon_egg
+      count: 1
+  ends_delight:dried_chorus_flower_campfire:
+    type: campfire_cooking
+    ingredient:
+      - "minecraft:chorus_flower"
+    time: 600
+    result:
+      id: ends_delight:dried_chorus_flower
+      count: 1
+  ends_delight:food_smelting_dried_endermite_meat:
+    type: smelting
+    ingredient:
+      - "ends_delight:raw_ender_mite_meat"
+    time: 200
+    experience: 0.35
+    result:
+      id: ends_delight:dried_endermite_meat
+      count: 1
+  ends_delight:food_chorus_fruit_pie:
+    type: shaped
+    pattern:
+      - "111"
+      - "234"
+      - "505"
+    ingredients:
+      "3":
+      - "minecraft:chorus_fruit"
+      - "ends_delight:chorus_fruit_grain"
+      "4": "ends_delight:dried_chorus_flower"
+      "2": "minecraft:poppy"
+      "1": "minecraft:wheat"
+      "0": "farmersdelight:pie_crust"
+      "5": "minecraft:sugar"
+    result:
+      id: ends_delight:chorus_fruit_pie
+      count: 1
+  ends_delight:food_campfire_cooking_roasted_dragon_meat_cuts_campfire:
+    type: campfire_cooking
+    ingredient:
+      - "ends_delight:raw_dragon_meat_cuts"
+    time: 600
+    result:
+      id: ends_delight:roasted_dragon_meat_cuts
+      count: 1
+  ends_delight:food_smoking_roasted_dragon_meat_cuts_smoking:
+    type: smoking
+    ingredient:
+      - "ends_delight:raw_dragon_meat_cuts"
+    time: 100
+    experience: 0.35
+    result:
+      id: ends_delight:roasted_dragon_meat_cuts
+      count: 1
+  ends_delight:food_smelting_fried_dragon_egg:
+    type: smelting
+    ingredient:
+      - "ends_delight:liquid_dragon_egg"
+    time: 200
+    experience: 0.35
+    result:
+      id: ends_delight:fried_dragon_egg
+      count: 1
+  ends_delight:food_end_mixed_salad:
+    type: shapeless
+    ingredients:
+      -
+        - "minecraft:chorus_fruit"
+        - "ends_delight:chorus_fruit_grain"
+      - "ends_delight:chorus_succulent"
+      - "ends_delight:chorus_succulent"
+      -
+        - "farmersdelight:cabbage"
+        - "farmersdelight:cabbage_leaf"
+      - "farmersdelight:tomato"
+      - "minecraft:bowl"
+    result:
+      id: ends_delight:end_mixed_salad
+      count: 1
+  ends_delight:food_campfire_cooking_dried_endermite_meat_campfire:
+    type: campfire_cooking
+    ingredient:
+      - "ends_delight:raw_ender_mite_meat"
+    time: 600
+    result:
+      id: ends_delight:dried_endermite_meat
+      count: 1
+  ends_delight:food_campfire_cooking_roasted_dragon_meat_campfire:
+    type: campfire_cooking
+    ingredient:
+      - "ends_delight:raw_dragon_meat"
+    time: 600
+    result:
+      id: ends_delight:roasted_dragon_meat
+      count: 1
+  ends_delight:food_smoking_roasted_shulker_meat_smoking:
+    type: smoking
+    ingredient:
+      - "ends_delight:shulker_meat"
+    time: 100
+    experience: 0.35
+    result:
+      id: ends_delight:roasted_shulker_meat
+      count: 1
+  ends_delight:food_smelting_roasted_dragon_meat_cuts:
+    type: smelting
+    ingredient:
+      - "ends_delight:raw_dragon_meat_cuts"
+    time: 200
+    experience: 0.35
+    result:
+      id: ends_delight:roasted_dragon_meat_cuts
+      count: 1
+  ends_delight:food_campfire_cooking_roasted_shulker_meat_campfire:
+    type: campfire_cooking
+    ingredient:
+      - "ends_delight:shulker_meat"
+    time: 600
+    result:
+      id: ends_delight:roasted_shulker_meat
+      count: 1
+  ends_delight:food_grilled_shulker_block:
+    type: shaped
+    pattern:
+      - "353"
+      - "412"
+      - " 6 "
+    ingredients:
+      "3": "ends_delight:chorus_succulent"
+      "2": "minecraft:chorus_fruit"
+      "1": "ends_delight:roasted_shulker_meat"
+      "4": "farmersdelight:tomato"
+      "6": "minecraft:shulker_shell"
+      "5": "farmersdelight:onion"
+    result:
+      id: ends_delight:grilled_shulker_block
+      count: 1
+  ends_delight:food_dragon_leg_with_sauce_block:
+    type: shaped
+    pattern:
+      - "010"
+      - "232"
+      - "454"
+    ingredients:
+      "3": "ends_delight:smoked_dragon_leg"
+      "4": "minecraft:warped_fungus"
+      "2": "minecraft:crimson_fungus"
+      "1": "ends_delight:chorus_sauce"
+      "0": "farmersdelight:tomato"
+      "5": "minecraft:chorus_fruit"
+    result:
+      id: ends_delight:dragon_leg_with_sauce_block
+      count: 1
+  ends_delight:food_raw_ender_sausage:
+    type: shapeless
+    ingredients:
+      -
+        - "ends_delight:raw_dragon_meat_cuts"
+        - "ends_delight:raw_dragon_meat"
+      - "ends_delight:enderman_gristle"
+      - "ends_delight:chorus_sauce"
+    result:
+      id: ends_delight:raw_ender_sausage
+      count: 2
+  ends_delight:chorus_fruit_crate_to_chorus_fruit:
+    type: shapeless
+    ingredients:
+      - "ends_delight:chorus_fruit_crate"
+    result:
+      id: minecraft:chorus_fruit
+      count: 9
+  ends_delight:food_assorted_salad:
+    type: shapeless
+    ingredients:
+      - "minecraft:chorus_fruit"
+      - "ends_delight:chorus_succulent"
+      - "minecraft:crimson_fungus"
+      - "minecraft:warped_fungus"
+      -
+        - "farmersdelight:cabbage"
+        - "farmersdelight:cabbage_leaf"
+      - "farmersdelight:tomato"
+      - "minecraft:shulker_shell"
+    result:
+      id: ends_delight:assorted_salad
+      count: 1
+  ends_delight:food_smelting_roasted_shulker_meat_slice:
+    type: smelting
+    ingredient:
+      - "ends_delight:shulker_meat_slice"
+    time: 200
+    experience: 0.35
+    result:
+      id: ends_delight:roasted_shulker_meat_slice
+      count: 1
+  ends_delight:food_smoking_smoked_dragon_leg:
+    type: smoking
+    ingredient:
+      - "ends_delight:dragon_leg"
+    time: 200
+    experience: 0.35
+    result:
+      id: ends_delight:smoked_dragon_leg
+      count: 1
+  ends_delight:food_chorus_cookie:
+    type: shapeless
+    ingredients:
+      - "minecraft:wheat"
+      - "minecraft:wheat"
+      - "ends_delight:chorus_fruit_grain"
+    result:
+      id: ends_delight:chorus_cookie
+      count: 8
+  ends_delight:food_chorus_fruit_pie_from_slices:
+    type: shaped
+    pattern:
+      - "##"
+      - "##"
+    ingredients:
+      "#": "ends_delight:chorus_fruit_pie_slice"
+    result:
+      id: ends_delight:chorus_fruit_pie
+      count: 1
+  ends_delight:end_stone_knife:
+    type: shaped
+    pattern:
+      - "0"
+      - "1"
+    ingredients:
+      "1": "minecraft:popped_chorus_fruit"
+      "0": "minecraft:end_stone"
+    result:
+      id: ends_delight:end_stone_knife
+      count: 1
+  ends_delight:food_smelting_roasted_shulker_meat:
+    type: smelting
+    ingredient:
+      - "ends_delight:shulker_meat"
+    time: 200
+    experience: 0.35
+    result:
+      id: ends_delight:roasted_shulker_meat
+      count: 1
+  ends_delight:food_smoking_roasted_shulker_meat_slice_smoking:
+    type: smoking
+    ingredient:
+      - "ends_delight:shulker_meat_slice"
+    time: 100
+    experience: 0.35
+    result:
+      id: ends_delight:roasted_shulker_meat_slice
+      count: 1
+  ends_delight:food_end_barbecue_stick:
+    type: shapeless
+    ingredients:
+      -
+        - "ends_delight:roasted_shulker_meat"
+        - "ends_delight:roasted_shulker_meat_slice"
+      -
+        - "ends_delight:roasted_dragon_meat_cuts"
+        - "ends_delight:roasted_dragon_meat"
+      - "minecraft:chorus_fruit"
+      - "ends_delight:dried_endermite_meat"
+      - "minecraft:stick"
+      - "minecraft:stick"
+      - "minecraft:stick"
+    result:
+      id: ends_delight:end_barbecue_stick
+      count: 3
+  ends_delight:chorus_fruit_crate:
+    type: shaped
+    pattern:
+      - "###"
+      - "###"
+      - "###"
+    ingredients:
+      "#": "minecraft:chorus_fruit"
+    result:
+      id: ends_delight:chorus_fruit_crate
+      count: 1
+  ends_delight:end_stove:
+    type: shaped
+    pattern:
+      - "111"
+      - "2 2"
+      - "232"
+    ingredients:
+      "2": "minecraft:end_stone_bricks"
+      "1": "minecraft:popped_chorus_fruit"
+      "3": "minecraft:campfire"
+    result:
+      id: ends_delight:end_stove
+      count: 1
+  ends_delight:food_campfire_cooking_shulker_omelette_campfire:
+    type: campfire_cooking
+    ingredient:
+      - "ends_delight:shulker_omelette_mixture"
+    time: 600
+    result:
+      id: ends_delight:shulker_omelette
+      count: 1

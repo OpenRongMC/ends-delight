@@ -1,0 +1,98 @@
+recipes:
+  - id: ends_delight:paper_steamed_dragon_egg_block
+    time: 200
+    result: ends_delight:steamed_dragon_egg_block
+    container: ends_delight:half_dragon_egg_shell
+    ingredients:
+    - [ends_delight:liquid_dragon_egg]
+    - [ends_delight:shulker_meat, ends_delight:shulker_meat_slice]
+    - [minecraft:chorus_fruit, ends_delight:chorus_fruit_grain]
+    - [minecraft:brown_mushroom]
+    - [ends_delight:chorus_succulent]
+    - [farmersdelight:onion]
+  - id: ends_delight:food_shulker_soup
+    time: 200
+    result: ends_delight:shulker_soup
+    count: 1
+    ingredients:
+      - ["ends_delight:shulker_meat", "ends_delight:shulker_meat_slice"]
+      - ["ends_delight:dried_chorus_flower"]
+      - ["ends_delight:chorus_succulent"]
+  - id: ends_delight:food_ender_bamboo_rice
+    time: 200
+    result: ends_delight:ender_bamboo_rice
+    count: 2
+    ingredients:
+      - ["minecraft:bamboo"]
+      - ["farmersdelight:rice"]
+      - ["ends_delight:raw_dragon_meat_cuts", "ends_delight:raw_dragon_meat"]
+      - ["ends_delight:chorus_succulent"]
+      - ["minecraft:carrot"]
+      - ["farmersdelight:onion"]
+  - id: ends_delight:food_enderman_gristle_stew
+    time: 200
+    result: ends_delight:enderman_gristle_stew
+    count: 1
+    ingredients:
+      - ["ends_delight:enderman_gristle"]
+      - ["ends_delight:enderman_gristle"]
+      - ["ends_delight:dried_chorus_flower"]
+      - ["ends_delight:chorus_succulent"]
+  - id: ends_delight:food_dragon_breath_and_chorus_soup
+    time: 200
+    result: ends_delight:dragon_breath_and_chorus_soup
+    count: 1
+    ingredients:
+      - ["minecraft:suspicious_stew"]
+      - ["minecraft:dragon_breath"]
+      - ["ends_delight:dried_chorus_flower"]
+      - ["minecraft:chorus_fruit"]
+      - ["minecraft:chorus_fruit"]
+  - id: ends_delight:food_ender_congee
+    time: 200
+    container: minecraft:bowl
+    result: ends_delight:ender_congee
+    count: 1
+    ingredients:
+      - ["farmersdelight:rice"]
+      - ["ends_delight:dried_endermite_meat"]
+      - ["ends_delight:ender_pearl_grain"]
+  - id: ends_delight:food_chorus_flower_tea
+    time: 200
+    result: ends_delight:chorus_flower_tea
+    count: 1
+    ingredients:
+      - ["minecraft:ghast_tear"]
+      - ["ends_delight:dried_chorus_flower"]
+  - id: ends_delight:paper_bubble_tea
+    time: 200
+    result: ends_delight:bubble_tea
+    count: 1
+    ingredients:
+    - &id001
+      - minecraft:milk_bucket
+      - farmersdelight:milk_bottle
+    - - minecraft:chorus_fruit
+      - ends_delight:chorus_fruit_grain
+    - - ends_delight:ender_pearl_grain
+    container: minecraft:glass_bottle
+  - id: ends_delight:paper_chorus_fruit_milk_tea
+    time: 200
+    result: ends_delight:chorus_fruit_milk_tea
+    count: 1
+    ingredients:
+    - *id001
+    - - minecraft:chorus_fruit
+      - ends_delight:chorus_fruit_grain
+    container: minecraft:glass_bottle
+  - id: ends_delight:paper_chorus_fruit_wine
+    time: 200
+    result: ends_delight:chorus_fruit_wine
+    count: 1
+    ingredients:
+    - - minecraft:sugar
+    - - minecraft:chorus_fruit
+      - ends_delight:chorus_fruit_grain
+    - - minecraft:chorus_fruit
+      - ends_delight:chorus_fruit_grain
+    container: minecraft:glass_bottle

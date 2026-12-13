@@ -1,0 +1,100 @@
+recipes:
+  - id: ends_delight:food_roasted_shulker_meat_slice
+    input:
+      - "ends_delight:roasted_shulker_meat"
+    tools:
+      - "#c:tools/knife"
+    results:
+      - id: ends_delight:roasted_shulker_meat_slice
+        count: 1
+        chance: 1
+  - id: ends_delight:food_roasted_dragon_meat_cuts
+    input:
+      - "ends_delight:roasted_dragon_meat"
+    tools:
+      - "#c:tools/knife"
+    results:
+      - id: ends_delight:roasted_dragon_meat_cuts
+        count: 1
+        chance: 1
+  - id: ends_delight:ender_pearl_grain
+    input:
+      - "minecraft:ender_pearl"
+    tools:
+      - "#c:tools/knife"
+    results:
+      - id: ends_delight:ender_pearl_grain
+        count: 1
+        chance: 1
+  - id: ends_delight:food_shulker_meat_slice
+    input:
+      - "ends_delight:shulker_meat"
+    tools:
+      - "#c:tools/knife"
+    results:
+      - id: ends_delight:shulker_meat_slice
+        count: 1
+        chance: 1
+  - id: ends_delight:food_chorus_fruit_pie_cutting
+    input:
+      - "ends_delight:chorus_fruit_pie"
+    tools:
+      - "#c:tools/knife"
+    results:
+      - id: ends_delight:chorus_fruit_pie_slice
+        count: 1
+        chance: 1
+  - id: ends_delight:food_raw_dragon_meat_cuts
+    input:
+      - "ends_delight:raw_dragon_meat"
+    tools:
+      - "#c:tools/knife"
+    results:
+      - id: ends_delight:raw_dragon_meat_cuts
+        count: 1
+        chance: 1
+  - id: ends_delight:food_leg_to_meat
+    input:
+      - "ends_delight:dragon_leg"
+    tools:
+      - "#c:tools/knife"
+    results:
+      - id: ends_delight:raw_dragon_meat
+        count: 1
+        chance: 1
+      - id: minecraft:bone_meal
+        count: 1
+        chance: 1
+  - id: ends_delight:food_chorus_fruit_grain
+    input:
+      - "minecraft:chorus_fruit"
+    tools:
+      - "#c:tools/knife"
+    results:
+      - id: ends_delight:chorus_fruit_grain
+        count: 1
+        chance: 1
+  - id: ends_delight:crack_non_hatchable_dragon_egg
+    input:
+      - "ends_delight:non_hatchable_dragon_egg"
+    tools:
+      - "minecraft:nether_star"
+    results:
+      - id: ends_delight:liquid_dragon_egg
+        count: 1
+        chance: 1
+      - id: ends_delight:half_dragon_egg_shell
+        count: 1
+        chance: 1
+  - id: ends_delight:food_smoked_leg_to_meat
+    input:
+      - "ends_delight:smoked_dragon_leg"
+    tools:
+      - "#c:tools/knife"
+    results:
+      - id: ends_delight:roasted_dragon_meat
+        count: 1
+        chance: 1
+      - id: minecraft:bone_meal
+        count: 1
+        chance: 1

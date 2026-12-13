@@ -1,0 +1,854 @@
+items:
+  ends_delight:assorted_salad:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/assorted_salad
+    data:
+      item_name: "<!i><lang:item.ends_delight.assorted_salad>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 14
+        saturation: 0.5
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:bubble_tea:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/bubble_tea
+    data:
+      item_name: "<!i><lang:item.ends_delight.bubble_tea>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.5
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  ends_delight:chorus_cookie:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_cookie
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_cookie>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:chorus_flower_pie:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_flower_pie
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_flower_pie>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:chorus_flower_tea:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_flower_tea
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_flower_tea>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  ends_delight:chorus_fruit_crate:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_fruit_crate
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_fruit_crate>"
+    behavior:
+      type: block_item
+      block: ends_delight:chorus_fruit_crate
+  ends_delight:chorus_fruit_grain:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_fruit_grain
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_fruit_grain>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 1
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:chorus_fruit_milk_tea:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_fruit_milk_tea
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_fruit_milk_tea>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.5
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  ends_delight:chorus_fruit_pie:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_fruit_pie
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_fruit_pie>"
+    behavior:
+      type: block_item
+      block: ends_delight:chorus_fruit_pie
+  ends_delight:chorus_fruit_pie_slice:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_fruit_pie_slice
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_fruit_pie_slice>"
+  ends_delight:chorus_fruit_popsicle:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_fruit_popsicle
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_fruit_popsicle>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 3
+        saturation: 0.2
+        can_always_eat: true
+  ends_delight:chorus_fruit_wine:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_fruit_wine
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_fruit_wine>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  ends_delight:chorus_sauce:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_sauce
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_sauce>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 3
+        saturation: 0.5
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:chorus_succulent:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/chorus_succulent
+    data:
+      item_name: "<!i><lang:item.ends_delight.chorus_succulent>"
+    behavior:
+      type: block_item
+      block: ends_delight:chorus_succulent
+  ends_delight:dragon_breath_and_chorus_soup:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dragon_breath_and_chorus_soup
+    data:
+      item_name: "<!i><lang:item.ends_delight.dragon_breath_and_chorus_soup>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 16
+        saturation: 0.6
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:dragon_breath_soda:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dragon_breath_soda
+    data:
+      item_name: "<!i><lang:item.ends_delight.dragon_breath_soda>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: drink
+            sound: minecraft:entity.generic.drink
+            has_consume_particles: false
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 0
+        saturation: 0
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:glass_bottle
+  ends_delight:dragon_egg_shell_knife:
+    material: wooden_sword
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dragon_egg_shell_knife
+    data:
+      item_name: "<!i><lang:item.ends_delight.dragon_egg_shell_knife>"
+      max_damage: 250
+    settings:
+      disable_vanilla_behavior: false
+  ends_delight:dragon_leg:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dragon_leg
+    data:
+      item_name: "<!i><lang:item.ends_delight.dragon_leg>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:dragon_leg_with_sauce:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dragon_leg_with_sauce
+    data:
+      item_name: "<!i><lang:item.ends_delight.dragon_leg_with_sauce>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 10
+        saturation: 0.7
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:dragon_leg_with_sauce_block:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dragon_leg_with_sauce_block
+    data:
+      item_name: "<!i><lang:item.ends_delight.dragon_leg_with_sauce_block>"
+    behavior:
+      type: block_item
+      block: ends_delight:dragon_leg_with_sauce_block
+  ends_delight:dragon_meat_stew:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dragon_meat_stew
+    data:
+      item_name: "<!i><lang:item.ends_delight.dragon_meat_stew>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 10
+        saturation: 0.6
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:dragon_meat_stew_block:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dragon_meat_stew_block
+    data:
+      item_name: "<!i><lang:item.ends_delight.dragon_meat_stew_block>"
+    behavior:
+      type: block_item
+      block: ends_delight:dragon_meat_stew_block
+  ends_delight:dragon_tooth:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dragon_tooth
+    data:
+      item_name: "<!i><lang:item.ends_delight.dragon_tooth>"
+  ends_delight:dragon_tooth_knife:
+    material: wooden_sword
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dragon_tooth_knife
+    data:
+      item_name: "<!i><lang:item.ends_delight.dragon_tooth_knife>"
+      max_damage: 250
+    settings:
+      disable_vanilla_behavior: false
+  ends_delight:dried_chorus_flower:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dried_chorus_flower
+    data:
+      item_name: "<!i><lang:item.ends_delight.dried_chorus_flower>"
+  ends_delight:dried_endermite_meat:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/dried_endermite_meat
+    data:
+      item_name: "<!i><lang:item.ends_delight.dried_endermite_meat>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 5
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:end_barbecue_stick:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/end_barbecue_stick
+    data:
+      item_name: "<!i><lang:item.ends_delight.end_barbecue_stick>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 10
+        saturation: 0.7
+        can_always_eat: true
+  ends_delight:end_mixed_salad:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/end_mixed_salad
+    data:
+      item_name: "<!i><lang:item.ends_delight.end_mixed_salad>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 10
+        saturation: 0.6
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:end_stone_knife:
+    material: wooden_sword
+    model:
+      type: minecraft:model
+      path: ends_delight:item/end_stone_knife
+    data:
+      item_name: "<!i><lang:item.ends_delight.end_stone_knife>"
+      max_damage: 250
+    settings:
+      disable_vanilla_behavior: false
+  ends_delight:end_stove:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/end_stove
+    data:
+      item_name: "<!i><lang:item.ends_delight.end_stove>"
+    behavior:
+      type: block_item
+      block: ends_delight:end_stove
+  ends_delight:ender_bamboo_rice:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/ender_bamboo_rice
+    data:
+      item_name: "<!i><lang:item.ends_delight.ender_bamboo_rice>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 15
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:ender_congee:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/ender_congee
+    data:
+      item_name: "<!i><lang:item.ends_delight.ender_congee>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 10
+        saturation: 0.6
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:ender_noodle:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/ender_noodle
+    data:
+      item_name: "<!i><lang:item.ends_delight.ender_noodle>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.6
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:ender_pearl_grain:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/ender_pearl_grain
+    data:
+      item_name: "<!i><lang:item.ends_delight.ender_pearl_grain>"
+  ends_delight:ender_sausage:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/ender_sausage
+    data:
+      item_name: "<!i><lang:item.ends_delight.ender_sausage>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 9
+        saturation: 0.6
+        can_always_eat: true
+  ends_delight:enderman_gristle:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/enderman_gristle
+    data:
+      item_name: "<!i><lang:item.ends_delight.enderman_gristle>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.8
+        can_always_eat: true
+  ends_delight:enderman_gristle_stew:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/enderman_gristle_stew
+    data:
+      item_name: "<!i><lang:item.ends_delight.enderman_gristle_stew>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 7
+        saturation: 0.7
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:fried_dragon_egg:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/fried_dragon_egg
+    data:
+      item_name: "<!i><lang:item.ends_delight.fried_dragon_egg>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 20
+        saturation: 0.5
+        can_always_eat: true
+  ends_delight:grilled_shulker:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/grilled_shulker
+    data:
+      item_name: "<!i><lang:item.ends_delight.grilled_shulker>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.6
+        can_always_eat: false
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:grilled_shulker_block:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/grilled_shulker_block
+    data:
+      item_name: "<!i><lang:item.ends_delight.grilled_shulker_block>"
+    behavior:
+      type: block_item
+      block: ends_delight:grilled_shulker_block
+  ends_delight:half_dragon_egg_shell:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/half_dragon_egg_shell
+    data:
+      item_name: "<!i><lang:item.ends_delight.half_dragon_egg_shell>"
+  ends_delight:liquid_dragon_egg:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/liquid_dragon_egg
+    data:
+      item_name: "<!i><lang:item.ends_delight.liquid_dragon_egg>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 14
+        saturation: 0.5
+        can_always_eat: true
+  ends_delight:liquid_dragon_egg_in_shell:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/liquid_dragon_egg_in_shell
+    data:
+      item_name: "<!i><lang:item.ends_delight.liquid_dragon_egg_in_shell>"
+  ends_delight:non_hatchable_dragon_egg:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/non_hatchable_dragon_egg
+    data:
+      item_name: "<!i><lang:item.ends_delight.non_hatchable_dragon_egg>"
+  ends_delight:purpur_knife:
+    material: wooden_sword
+    model:
+      type: minecraft:model
+      path: ends_delight:item/purpur_knife
+    data:
+      item_name: "<!i><lang:item.ends_delight.purpur_knife>"
+      max_damage: 250
+    settings:
+      disable_vanilla_behavior: false
+  ends_delight:raw_dragon_meat:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/raw_dragon_meat
+    data:
+      item_name: "<!i><lang:item.ends_delight.raw_dragon_meat>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:raw_dragon_meat_cuts:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/raw_dragon_meat_cuts
+    data:
+      item_name: "<!i><lang:item.ends_delight.raw_dragon_meat_cuts>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 3
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:raw_ender_mite_meat:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/raw_ender_mite_meat
+    data:
+      item_name: "<!i><lang:item.ends_delight.raw_ender_mite_meat>"
+  ends_delight:raw_ender_sausage:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/raw_ender_sausage
+    data:
+      item_name: "<!i><lang:item.ends_delight.raw_ender_sausage>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.6
+        can_always_eat: true
+  ends_delight:roasted_dragon_meat:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/roasted_dragon_meat
+    data:
+      item_name: "<!i><lang:item.ends_delight.roasted_dragon_meat>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 15
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:roasted_dragon_meat_cuts:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/roasted_dragon_meat_cuts
+    data:
+      item_name: "<!i><lang:item.ends_delight.roasted_dragon_meat_cuts>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:roasted_dragon_steak:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/roasted_dragon_steak
+    data:
+      item_name: "<!i><lang:item.ends_delight.roasted_dragon_steak>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: eat
+            sound: minecraft:entity.generic.eat
+            has_consume_particles: true
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 18
+        saturation: 0.5
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:roasted_shulker_meat:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/roasted_shulker_meat
+    data:
+      item_name: "<!i><lang:item.ends_delight.roasted_shulker_meat>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.5
+        can_always_eat: true
+  ends_delight:roasted_shulker_meat_slice:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/roasted_shulker_meat_slice
+    data:
+      item_name: "<!i><lang:item.ends_delight.roasted_shulker_meat_slice>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 3
+        saturation: 0.8
+        can_always_eat: true
+  ends_delight:shulker_meat:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/shulker_meat
+    data:
+      item_name: "<!i><lang:item.ends_delight.shulker_meat>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 4
+        saturation: 0.5
+        can_always_eat: true
+  ends_delight:shulker_meat_slice:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/shulker_meat_slice
+    data:
+      item_name: "<!i><lang:item.ends_delight.shulker_meat_slice>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 2
+        saturation: 0.6
+        can_always_eat: true
+  ends_delight:shulker_omelette:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/shulker_omelette
+    data:
+      item_name: "<!i><lang:item.ends_delight.shulker_omelette>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 11
+        saturation: 0.6
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:shulker_omelette_mixture:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/shulker_omelette_mixture
+    data:
+      item_name: "<!i><lang:item.ends_delight.shulker_omelette_mixture>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 5
+        saturation: 0.5
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:shulker_soup:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/shulker_soup
+    data:
+      item_name: "<!i><lang:item.ends_delight.shulker_soup>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 8
+        saturation: 0.6
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:smoked_dragon_leg:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/smoked_dragon_leg
+    data:
+      item_name: "<!i><lang:item.ends_delight.smoked_dragon_leg>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 15
+        saturation: 0.6
+        can_always_eat: false
+  ends_delight:steamed_dragon_egg:
+    $$<=1.21.1:
+      material: potion
+    $$>=1.21.2:
+      material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/steamed_dragon_egg
+    data:
+      item_name: "<!i><lang:item.ends_delight.steamed_dragon_egg>"
+      components:
+        $$>=1.21.2:
+          minecraft:consumable:
+            consume_seconds: 1.6
+            animation: eat
+            sound: minecraft:entity.generic.eat
+            has_consume_particles: true
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 12
+        saturation: 0.6
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:steamed_dragon_egg_block:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/steamed_dragon_egg_block
+    data:
+      item_name: "<!i><lang:item.ends_delight.steamed_dragon_egg_block>"
+    behavior:
+      type: block_item
+      block: ends_delight:steamed_dragon_egg_block
+  ends_delight:stir_fried_shulker_meat:
+    material: mushroom_stew
+    model:
+      type: minecraft:model
+      path: ends_delight:item/stir_fried_shulker_meat
+    data:
+      item_name: "<!i><lang:item.ends_delight.stir_fried_shulker_meat>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 10
+        saturation: 0.8
+        can_always_eat: true
+    settings:
+      consume_replacement: minecraft:bowl
+  ends_delight:stuffed_rice_cake:
+    material: paper
+    model:
+      type: minecraft:model
+      path: ends_delight:item/stuffed_rice_cake
+    data:
+      item_name: "<!i><lang:item.ends_delight.stuffed_rice_cake>"
+      components:
+        minecraft:max_stack_size: 16
+      food:
+        nutrition: 6
+        saturation: 0.7
+        can_always_eat: true
